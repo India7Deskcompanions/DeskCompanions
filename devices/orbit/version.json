@@ -1,8 +1,8 @@
 {
   "device": "ORBIT",
-  "version": "1.0.3",
-  "firmware_url": "https://github.com/India7Deskcompanions/DeskCompanions/releases/download/orbit-v1.0.3/orbit_v1.0.3.bin",
-  "release_date": "2026-10-15",
+  "version": "1.0.4",
+  "firmware_url": "https://github.com/India7Deskcompanions/DeskCompanions/releases/download/orbit-v1.0.4/Orbit_v1.0.4.bin",
+  "release_date": "2026-12-21",
   "mandatory": false,
-  "notes_text": "Migliorata la regolazione del volume e aggiunta un'anteprima sonora durante la modifica."
+  "notes_text": "Release ufficiale DeskCompanions V1.0. Consolidamento firmware stabile e nuova icona PWA."
 }
