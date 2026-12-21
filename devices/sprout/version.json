@@ -1,6 +1,8 @@
 {
   "device": "SPROUT",
-  "version": "1.0.0",
-  "firmware_url": "https://github.com/India7Deskcompanions/DeskCompanions/releases/download/sprout_v1.0.0/sprout_v1.0.0.bin",
-  "notes_text": "Prima release ufficiale SPROUT v1.0.0"
+  "version": "1.0.4",
+  "firmware_url": "https://github.com/India7Deskcompanions/DeskCompanions/releases/download/sprout-v1.0.4/Sprout_v1.0.4.bin",
+  "release_date": "2026-12-21",
+  "mandatory": false,
+  "notes_text": "Release ufficiale DeskCompanions V1.0. Consolidamento firmware stabile, nuova icona PWA e monitoraggio della qualita dell'aria."
 }
