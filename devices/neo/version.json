@@ -1,6 +1,8 @@
 {
   "device": "NEO",
-  "version": "1.0.0",
-  "firmware_url": "https://github.com/India7Deskcompanions/DeskCompanions/releases/download/neo_v1.0.0/neo_v1.0.0.bin",
-  "notes_text": "Prima release ufficiale NEO v1.0.0"
+  "version": "1.0.4",
+  "firmware_url": "https://github.com/India7Deskcompanions/DeskCompanions/releases/download/neo-v1.0.4/Neo_v1.0.4.bin",
+  "release_date": "2026-12-21",
+  "mandatory": false,
+  "notes_text": "Release ufficiale DeskCompanions V1.0. Consolidamento firmware stabile, nuova icona PWA e galleria ARTE giornaliera."
 }
